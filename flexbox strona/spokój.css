@@ -1,0 +1,30 @@
+h1 {
+    font-family: Papyrus;
+    text-align: center;
+}
+body {
+    background-color:rgb(228, 154, 97);
+}
+#img1{
+    width:600px;
+    float:left;
+}
+#img2{
+    width:700px;
+    float:left;
+}
+#img3{
+    width:600px;
+    float:left;
+}
+#img4{
+    width:600px;
+    float:left;
+}
+#stopka{
+    border:black solid;
+    background-color: rgb(253, 200, 160);
+    border-radius: 7px;
+    display: inline-block;
+    font-size:40px;
+}
